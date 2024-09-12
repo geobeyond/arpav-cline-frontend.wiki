@@ -1,0 +1,90 @@
+## Menu generale
+### Schermata di home
+La Piattaforma proiezioni climatiche per il Nord-Est [https://clima.arpa.veneto.it/](https://clima.arpa.veneto.it/), nel seguito piattaforma,  si presenta con la schermata di home seguente.  
+Premendo in alto a sinistra sul nome della piattaforma è possibile ritornare alla pagina iniziale.  
+In alto a destra è possibile cliccare con il mouse su “Info e avvertenze”, che fornisce tutte le informazioni necessarie per la comprensione e utilizzo consapevole della piattaforma; segue “Privacy policy”, che riporta l’informativa del trattamento dei dati personali e “Data policy”, che riporta i dettagli della licenza dei dati ambientali.   
+**Prima di utilizzare la piattaforma si raccomanda la lettura di tali sezioni.**
+
+![schermata_home](https://user-images.githubusercontent.com/1787945/230062040-e65867e7-193b-4c32-87b1-4bc0a468c150.png)
+
+### Indicatori
+Gli indicatori climatici descrivono il clima e i suoi cambiamenti nel corso del tempo.  
+Nella piattaforma tali indicatori forniscono informazioni circa le temperature medie, temperature estreme, precipitazioni medie, periodi secchi, precipitazioni estreme e precipitazioni nevose attese per il futuro.  
+Sul primo tab in alto a sinistra "Indicatori", è possibile spuntare quello di interesse tra un insieme di 11 indicatori climatici; vicino a ciascuno c'è un info-point, in corrispondenza del quale scorrendo con il mouse è possibile vedere la definizione utilizzata per lo specifico indicatore. 
+
+![image](https://user-images.githubusercontent.com/8247321/229272179-17cf7805-44c4-4aa2-988a-4af42a92c977.png)
+
+### Modello e scenario
+Sul secondo tab "Modello e scenario" è possibile selezionare tra un insieme di 5 modelli regionali climatici e una “media di ensemble”, quest’ultimo visualizzato di default.  
+Come riportato in “Info e avvertenze”, **sono presenti 5 diverse simulazioni modellistiche e una media di ensemble come migliore proiezione per il futuro. Tutte le simulazioni modellistiche sono caratterizzate da un certo grado di incertezza, che è dovuta essenzialmente allo scenario di emissione, alla rappresentazione dei processi fisici (fisica delle nubi, bilancio energetico alla superficie, …) e alla variabilità naturale del sistema climatico. L’incertezza dei modelli considerati è fornita dalla deviazione standard dell’insieme di modelli considerati. Nell’utilizzo delle proiezioni, la media di ensemble può essere considerata come la proiezione futura più probabile, ma l’incertezza fornita dai diversi output delle varie simulazioni modellistiche va sempre tenuta in considerazione.**    
+Nello stesso tab è possibile poi selezionare tra 3 scenari con emissioni di gas serra via via crescenti: RCP2.6 scenario con forte mitigazione delle emissioni di gas serra; RCP4.5 scenario intermedio di stabilizzazione; RCP8.5 scenario senza mitigazione.   
+Scorrendo con il mouse su info-point è possibile trovare una breve descrizione dei modelli e degli scenari.
+
+![image](https://user-images.githubusercontent.com/8247321/229272410-013cab58-ab9d-4b3e-b69e-187af60de2a0.png)
+
+### Quantità e periodo
+Sul terzo tab “Quantità e periodo” è possibile selezionare su quale range temporale è calcolata la “Media” dell’indicatore, “trentennale” (media sul trentennio) o “annuale” (media sull’anno).  
+E’ possibile selezionare due diverse “Quantità”: “anomalia”, intesa come variazione nel futuro rispetto al periodo di riferimento passato (1976-2005) oppure “valore assoluto”, inteso come valore effettivo nel periodo selezionato.  
+Nel caso della media trentennale è possibile selezionare solo l’anomalia, nel caso della media annuale è possibile selezionare sia anomalia che valore assoluto. In caso di anomalia trentennale è necessario sezionare anche il “Periodo” futuro di interesse: “2021-2050” (anomalia del periodo 2021-2050 rispetto al 1976-2005),  oppure “2071-2100” (anomalia del 2071-2100 rispetto al 1976-2005).  
+Scorrendo con il mouse su info-point è possibile trovare una breve descrizione dei vari livelli informativi.
+
+![image](https://user-images.githubusercontent.com/8247321/229272863-711986ce-8140-42d9-8cca-4045625f543b.png)
+
+### Stagione
+Sul quarto tab “Stagione” è possibile selezionare la stagione su cui viene calcolato l'indicatore: anno (da gennaio a dicembre), inverno (dicembre-gennaio-febbraio), primavera (marzo-aprile-maggio), estate (giugno-luglio-agosto), autunno (settembre-ottobre-novembre). Scorrendo con il mouse su info-point è possibile trovare una breve descrizione dei vari livelli informativi.
+
+![image](https://user-images.githubusercontent.com/8247321/229273138-f212e716-e536-4f5e-aa7d-52289efd043d.png)
+
+### Scarica Dati e Scarica Mappa
+Su “Scarica dati” è possibile eseguire il download dei dati sottostanti alla mappa in formato NetCDF (Network Common Data Form, è un set di librerie software e formati dati indipendente dalla macchina che supporta la creazione, accesso e condivisione di dati scientifici orientati agli array).  
+Su “Scarica mappa” è possibile eseguire il download di una foto della mappa visualizzata (screenshot) in formato png.
+
+![image](https://user-images.githubusercontent.com/8247321/229273534-b90df4bb-242d-48f8-b4f9-5e50b49d047d.png)
+
+#### Modulo per scaricare i dati
+Se si clicca su “Scarica dati” si apre un modulo per il download dei dati.  
+In alto a sinistra ci sono i dati di riepilogo dei vari livelli informativi richiesti: indicatore, modello e scenario, quantità e periodo, stagione, unità di misura.  
+E’ possibile eseguire un ritaglio dei dati richiesti: per quanto riguarda l’intervallo temporale, agendo con il mouse sull’anno di inizio e fine si può selezionare l’intervallo temporale; inserendo i valori di lat/lon di interesse è possibile selezionare una particolare area geografica di interesse.  
+Successivamente è necessario inserire alcune informazioni obbligatorie: “soggetto” (pubblico/privato), motivo del download (motivi di studio/ricerca, compiti istituzionali, motivi commerciali, altro); ed eventualmente altre informazioni facoltative: comune di interesse dal menù a tendina e istituzione/azienda di appartenenza. Tali informazioni sono raccolte esclusivamente per fini statistici e rimangono in memoria nel caso in cui venga selezionato un altro punto o un differente livello informativo.  
+Prima di procedere al download, è necessario spuntare la “Presa visione” della “Data policy” e delle “Info e avvertenze” descritte nelle apposite sezioni.  
+Infine si può cliccare su “Scarica NetCDF” e procedere con il download. Il file NetCDF scaricato contiene la selezione del tempo e selezione geografica richiesti dall’utente.
+
+![image](https://user-images.githubusercontent.com/8247321/229273985-cd1c80c6-40b8-4296-ac43-a4451d982e51.png)
+
+## Navigazione e strumenti della mappa
+Nell’immagine seguente si riporta una serie di funzionalità per la navigazione della mappa.  
+In alto a sinistra della mappa è possibile selezionare dal menù a tendina il nome del comune di interesse, centrare la mappa e modificare la trasparenza del livello informativo mostrato.  
+In alto a destra si trova lo zoom della mappa, il selettore della mappa di sfondo (attualmente disponibili OpenStreetMap, immagini satellitari Sentinel), la palette con grandezza e unità di misura dello strato informativo visualizzato.  
+In basso a destra sono visualizzate le coordinate del puntatore; in caso di media annuale, compare in basso a sinistra un selettore del tempo dove è possibile la selezione dell’anno da visualizzare. 
+
+![image](https://user-images.githubusercontent.com/8247321/229274630-2fcc8062-c5b0-4122-bfe8-32f5d6bd832b.png)
+
+### Selezione di un punto: medie trentennali
+In caso di medie trentennali, se si clicca con il mouse su un punto qualsiasi della mappa compaiono i confini comunali; in alto a sinistra a fianco del menù a tendina dei comuni compaiono il valore del livello informativo mostrato nel punto e l’anno di riferimento, che in caso di media trentennale si riferisce all’anno mediano del trentennio (2036 per il trentennio 2021-2050, 2086 per il trentennio 2071-2100).  
+In alternativa, a partire dal menù a tendina dei comuni è possibile digitare il comune di interesse o selezionarlo dalla lista. In questo caso viene visualizzato il punto corrispondente al centroide del comune selezionato. 
+
+![image](https://user-images.githubusercontent.com/8247321/229275501-7c218460-5126-40cd-8d0f-52672ab44640.png)
+
+
+### Selezione di un punto: serie annuali
+In caso di medie annuali, se si clicca con il mouse su un punto della mappa compaiono i confini comunali; in questo caso, a fianco del menù a tendina dei comuni compare un simbolo di doppia linea che rappresenta l'andamento; se si preme su questa ultima si apre un modulo di visualizzazione della serie temporale per il punto selezionato.  
+In basso a sinistra è presente un selettore tempo dove è possibile la selezione dell’anno da visualizzare.  
+Come riportato in “Info e avvertenze”, **si tratta di proiezioni climatiche e non di previsioni a lungo termine. Pertanto, il valore annuale non ha validità come previsione, ma ha validità esclusivamente in un contesto di trend trentennale.** Per tale motivo non compare il valore dello strato informativo selezionato per il singolo punto e per il singolo anno di fianco al menù a tendina dei comuni.  
+In alternativa, è possibile digitare nel menù a tendina dei comuni il comune di interesse. In questo caso verrà visualizzato il punto corrispondente al centroide del comune selezionato. 
+
+![image](https://user-images.githubusercontent.com/8247321/229275223-54d74a42-e472-4c05-adf1-3c7e007bc4c7.png)
+
+#### Visualizzazione e download di serie temporali in un punto
+Dopo aver selezionato la media annuale su un punto di interesse nelle modalità specificate nel paragrafo precedente, è possibile aprire il modulo di visualizzazione e download delle serie temporali in un punto premendo il simbolo di doppia linea a fianco del menù a tendina dei comuni.  
+In alto a sinistra ci  sono due menù a tendina dove è possibile selezionare due diversi modelli per visualizzarne il confronto.  
+E’ possibile visualizzare la serie temporale come media mobile su 11 anni (visualizzata di default) che consente di apprezzare meglio il trend, oppure visualizzarla anno per anno agendo con il mouse sul selettore “Media mobile 11 anni”.  
+Segue la visualizzazione delle serie temporali associate ai modelli selezionati per i 3 diversi RCP, eventualmente selezionabili/deselezionabili agendo con il mouse sulle etichette della legenda.  
+E’ poi possibile selezionare l’anno di inizio e fine  agendo con il mouse sulla barra orizzontale dei tempi.  
+Scorrendo con il mouse le varie linee rappresentate è possibile leggerne i valori a video.  
+Premendo sulla macchina fotografica è possibile scaricare l’immagine in formato png.  
+Analogamente al modulo di “Scarica dati” è possibile scaricare i dati dei modelli, degli RCP e del punto selezionati in formato csv, previa compilazione di alcune informazioni e spunta della presa visione della “data policy” e delle “info e avvertenze”.  
+Tali informazioni rimangono in memoria, se viene selezionato un altro punto o un differente livello informativo.  
+In questo caso, viene scaricato un archivio zip contenente i file csv corrispondenti agli RCP selezionati, con la selezione degli anni richiesta.  
+Come riportato in “Info e avvertenze”, **la risoluzione effettiva delle simulazioni modellistiche è circa 2-3 volte minore rispetto al passo di griglia e quindi non è possibile descrivere fenomeni al di sotto di questa dimensione. Ad esempio, se il modello ha passo di griglia 11 km la risoluzione effettiva è circa 30 km; nel download dell’indicatore sul singolo punto è sempre necessario tener conto di questo aspetto per l’utilizzo del dato.**
+
+![image](https://user-images.githubusercontent.com/8247321/229275993-55de74cb-b4f7-436e-8648-75e42472ff0d.png)
