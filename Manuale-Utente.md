@@ -16,20 +16,22 @@ I bottoni disabilitati stanno a significare che la sezione corrispondente non è
 
 <img width="1320" alt="image" src="https://github.com/user-attachments/assets/8010c4f1-02b8-4044-944d-4b6d2e1a32a9">
 
-### Indicatori
+## Indicatori
+
 Gli indicatori climatici descrivono il clima e i suoi cambiamenti nel corso del tempo.  
 Nella piattaforma tali indicatori forniscono informazioni circa le temperature medie, temperature estreme, precipitazioni medie, periodi secchi, precipitazioni estreme e precipitazioni nevose attese per il futuro.  
-Sul primo tab in alto a sinistra "Indicatori", è possibile spuntare quello di interesse tra un insieme di 11 indicatori climatici; vicino a ciascuno c'è un info-point, in corrispondenza del quale scorrendo con il mouse è possibile vedere la definizione utilizzata per lo specifico indicatore. 
+Sul primo tab in alto a sinistra _**INDICATORE**_, è possibile spuntare quello di interesse tra un insieme di 11 indicatori climatici; vicino a ciascuno c'è un info-point, in corrispondenza del quale scorrendo con il mouse è possibile vedere la definizione utilizzata per lo specifico indicatore. 
 
-![image](https://user-images.githubusercontent.com/8247321/229272179-17cf7805-44c4-4aa2-988a-4af42a92c977.png)
+<img width="1919" alt="image" src="https://github.com/user-attachments/assets/da29e379-5c44-427d-923f-241d65019855">
 
-### Modello e scenario
-Sul secondo tab "Modello e scenario" è possibile selezionare tra un insieme di 5 modelli regionali climatici e una “media di ensemble”, quest’ultimo visualizzato di default.  
-Come riportato in “Info e avvertenze”, **sono presenti 5 diverse simulazioni modellistiche e una media di ensemble come migliore proiezione per il futuro. Tutte le simulazioni modellistiche sono caratterizzate da un certo grado di incertezza, che è dovuta essenzialmente allo scenario di emissione, alla rappresentazione dei processi fisici (fisica delle nubi, bilancio energetico alla superficie, …) e alla variabilità naturale del sistema climatico. L’incertezza dei modelli considerati è fornita dalla deviazione standard dell’insieme di modelli considerati. Nell’utilizzo delle proiezioni, la media di ensemble può essere considerata come la proiezione futura più probabile, ma l’incertezza fornita dai diversi output delle varie simulazioni modellistiche va sempre tenuta in considerazione.**    
+## Modello e scenario
+
+Sul secondo tab _**MODELLO E SCENARIO**_ è possibile selezionare tra un insieme di 5 modelli regionali climatici e una _**Media ensemble**_, quest’ultimo visualizzato di default.  
+Come riportato in _**Info e avvertenze**_, *sono presenti 5 diverse simulazioni modellistiche e una media di ensemble come migliore proiezione per il futuro. Tutte le simulazioni modellistiche sono caratterizzate da un certo grado di incertezza, che è dovuta essenzialmente allo scenario di emissione, alla rappresentazione dei processi fisici (fisica delle nubi, bilancio energetico alla superficie, …) e alla variabilità naturale del sistema climatico. L'incertezza dei modelli considerati è fornita dalla deviazione standard dell’insieme di modelli considerati. Nell'utilizzo delle proiezioni, la media di ensemble può essere considerata come la proiezione futura più probabile, ma l'incertezza fornita dai diversi output delle varie simulazioni modellistiche va sempre tenuta in considerazione*.
 Nello stesso tab è possibile poi selezionare tra 3 scenari con emissioni di gas serra via via crescenti: RCP2.6 scenario con forte mitigazione delle emissioni di gas serra; RCP4.5 scenario intermedio di stabilizzazione; RCP8.5 scenario senza mitigazione.   
 Scorrendo con il mouse su info-point è possibile trovare una breve descrizione dei modelli e degli scenari.
 
-![image](https://user-images.githubusercontent.com/8247321/229272410-013cab58-ab9d-4b3e-b69e-187af60de2a0.png)
+<img width="1919" alt="image" src="https://github.com/user-attachments/assets/d204acf8-f300-4d57-97ae-0f2462a3ca06">
 
 ### Quantità e periodo
 Sul terzo tab “Quantità e periodo” è possibile selezionare su quale range temporale è calcolata la “Media” dell’indicatore, “trentennale” (media sul trentennio) o “annuale” (media sull’anno).  
