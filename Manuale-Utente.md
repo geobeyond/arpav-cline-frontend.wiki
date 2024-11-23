@@ -7,6 +7,8 @@ Premendo in alto a sinistra sul nome della piattaforma è possibile ritornare al
 In alto a destra è possibile cliccare con il mouse su _**Info e avvertenze**_, che fornisce tutte le informazioni necessarie per la comprensione e utilizzo consapevole della piattaforma; segue _**Privacy policy**_, che riporta l’informativa del trattamento dei dati personali e _**Data policy**_, che riporta i dettagli della licenza dei dati ambientali.
 **Prima di utilizzare la piattaforma si raccomanda la lettura di tali sezioni.**
 
+Il _**Barometro del clima**_ nel grafico al centro della pagina può essere utilizzato per visualizzare nel dettaglio i valori delle proiezioni climatiche per i tre diversi scenari e le osservazioni da stazione della temperatura registrata. Per una maggiore comprensione eseguendo il click sulle etichette di scenari ed osservazioni i corrispondenti plot sul grafico si possono disabilitare e abilitare nuovamente con click successivi.
+
 <img width="1368" alt="image" src="https://github.com/user-attachments/assets/c4614a4c-651c-4481-ab23-759163bfefbf">
 
 ### Indicatori
