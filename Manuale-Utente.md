@@ -90,7 +90,7 @@ In basso a sinistra è presente un selettore tempo dove è possibile la selezion
 Come riportato in “Info e avvertenze”, **si tratta di proiezioni climatiche e non di previsioni a lungo termine. Pertanto, il valore annuale non ha validità come previsione, ma ha validità esclusivamente in un contesto di trend trentennale.** Per tale motivo non compare il valore dello strato informativo selezionato per il singolo punto e per il singolo anno di fianco al menù a tendina dei comuni.  
 In alternativa, è possibile digitare nel menù a tendina dei comuni il comune di interesse. In questo caso verrà visualizzato il punto corrispondente al centroide del comune selezionato. 
 
-<img width="1185" alt="image" src="https://github.com/user-attachments/assets/a204dce9-b1a6-4477-ba94-9e12cf6953aa">
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/f5f8cca0-3131-4f3b-ab34-bbcdd57a6c51">
 
 ### Visualizzazione e download di serie temporali in un punto
 
