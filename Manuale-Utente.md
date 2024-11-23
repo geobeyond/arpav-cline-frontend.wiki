@@ -5,7 +5,7 @@ Premendo in alto a sinistra sul nome della piattaforma è possibile ritornare al
 In alto a destra è possibile cliccare con il mouse su “Info e avvertenze”, che fornisce tutte le informazioni necessarie per la comprensione e utilizzo consapevole della piattaforma; segue “Privacy policy”, che riporta l’informativa del trattamento dei dati personali e “Data policy”, che riporta i dettagli della licenza dei dati ambientali.   
 **Prima di utilizzare la piattaforma si raccomanda la lettura di tali sezioni.**
 
-![schermata_home](https://user-images.githubusercontent.com/1787945/230062040-e65867e7-193b-4c32-87b1-4bc0a468c150.png)
+<img width="1368" alt="image" src="https://github.com/user-attachments/assets/c4614a4c-651c-4481-ab23-759163bfefbf">
 
 ### Indicatori
 Gli indicatori climatici descrivono il clima e i suoi cambiamenti nel corso del tempo.  
