@@ -1,8 +1,10 @@
-## Menu generale
-### Schermata di home
-La Piattaforma proiezioni climatiche per il Nord-Est [https://clima.arpa.veneto.it/](https://clima.arpa.veneto.it/), nel seguito piattaforma,  si presenta con la schermata di home seguente.  
+# Menu generale
+
+## Homepage
+
+La Piattaforma CliMA Nord-Est [https://clima.arpa.veneto.it/](https://clima.arpa.veneto.it/), nel seguito piattaforma,  si presenta con la homepage della figura seguente.  
 Premendo in alto a sinistra sul nome della piattaforma è possibile ritornare alla pagina iniziale.  
-In alto a destra è possibile cliccare con il mouse su “Info e avvertenze”, che fornisce tutte le informazioni necessarie per la comprensione e utilizzo consapevole della piattaforma; segue “Privacy policy”, che riporta l’informativa del trattamento dei dati personali e “Data policy”, che riporta i dettagli della licenza dei dati ambientali.   
+In alto a destra è possibile cliccare con il mouse su _**Info e avvertenze**_, che fornisce tutte le informazioni necessarie per la comprensione e utilizzo consapevole della piattaforma; segue _**Privacy policy**_, che riporta l’informativa del trattamento dei dati personali e _**Data policy**_, che riporta i dettagli della licenza dei dati ambientali.
 **Prima di utilizzare la piattaforma si raccomanda la lettura di tali sezioni.**
 
 <img width="1368" alt="image" src="https://github.com/user-attachments/assets/c4614a4c-651c-4481-ab23-759163bfefbf">
