@@ -74,34 +74,38 @@ In alto a sinistra della mappa è possibile selezionare dal menù a tendina il n
 In alto a destra si trova lo zoom della mappa, il selettore della mappa di sfondo (attualmente disponibili OpenStreetMap, immagini satellitari Sentinel), la palette con grandezza e unità di misura dello strato informativo visualizzato.  
 In basso a destra sono visualizzate le coordinate del puntatore; in caso di media annuale, compare in basso a sinistra un selettore del tempo dove è possibile la selezione dell’anno da visualizzare. 
 
-![image](https://user-images.githubusercontent.com/8247321/229274630-2fcc8062-c5b0-4122-bfe8-32f5d6bd832b.png)
+<img width="1185" alt="image" src="https://github.com/user-attachments/assets/2c573278-59c1-4d42-a309-6a04eaf8967b">
 
-### Selezione di un punto: medie trentennali
+## Selezione di un punto: medie trentennali
+
 In caso di medie trentennali, se si clicca con il mouse su un punto qualsiasi della mappa compaiono i confini comunali; in alto a sinistra a fianco del menù a tendina dei comuni compaiono il valore del livello informativo mostrato nel punto e l’anno di riferimento, che in caso di media trentennale si riferisce all’anno mediano del trentennio (2036 per il trentennio 2021-2050, 2086 per il trentennio 2071-2100).  
 In alternativa, a partire dal menù a tendina dei comuni è possibile digitare il comune di interesse o selezionarlo dalla lista. In questo caso viene visualizzato il punto corrispondente al centroide del comune selezionato. 
 
-![image](https://user-images.githubusercontent.com/8247321/229275501-7c218460-5126-40cd-8d0f-52672ab44640.png)
+<img width="1185" alt="image" src="https://github.com/user-attachments/assets/0a8f3e68-8f61-4bd1-b299-a65882f4ba22">
 
+## Selezione di un punto: serie annuali
 
-### Selezione di un punto: serie annuali
 In caso di medie annuali, se si clicca con il mouse su un punto della mappa compaiono i confini comunali; in questo caso, a fianco del menù a tendina dei comuni compare un simbolo di doppia linea che rappresenta l'andamento; se si preme su questa ultima si apre un modulo di visualizzazione della serie temporale per il punto selezionato.  
 In basso a sinistra è presente un selettore tempo dove è possibile la selezione dell’anno da visualizzare.  
 Come riportato in “Info e avvertenze”, **si tratta di proiezioni climatiche e non di previsioni a lungo termine. Pertanto, il valore annuale non ha validità come previsione, ma ha validità esclusivamente in un contesto di trend trentennale.** Per tale motivo non compare il valore dello strato informativo selezionato per il singolo punto e per il singolo anno di fianco al menù a tendina dei comuni.  
 In alternativa, è possibile digitare nel menù a tendina dei comuni il comune di interesse. In questo caso verrà visualizzato il punto corrispondente al centroide del comune selezionato. 
 
-![image](https://user-images.githubusercontent.com/8247321/229275223-54d74a42-e472-4c05-adf1-3c7e007bc4c7.png)
+<img width="1185" alt="image" src="https://github.com/user-attachments/assets/a204dce9-b1a6-4477-ba94-9e12cf6953aa">
 
-#### Visualizzazione e download di serie temporali in un punto
+### Visualizzazione e download di serie temporali in un punto
+
 Dopo aver selezionato la media annuale su un punto di interesse nelle modalità specificate nel paragrafo precedente, è possibile aprire il modulo di visualizzazione e download delle serie temporali in un punto premendo il simbolo di doppia linea a fianco del menù a tendina dei comuni.  
 In alto a sinistra ci  sono due menù a tendina dove è possibile selezionare due diversi modelli per visualizzarne il confronto.  
-E’ possibile visualizzare la serie temporale come media mobile su 11 anni (visualizzata di default) che consente di apprezzare meglio il trend, oppure visualizzarla anno per anno agendo con il mouse sul selettore “Media mobile 11 anni”.  
+E' possibile visualizzare la serie temporale come media mobile su 11 anni (visualizzata di default) che consente di apprezzare meglio il trend, oppure visualizzarla anno per anno agendo con il mouse sul selettore *Media mobile 11 anni*.  
 Segue la visualizzazione delle serie temporali associate ai modelli selezionati per i 3 diversi RCP, eventualmente selezionabili/deselezionabili agendo con il mouse sulle etichette della legenda.  
-E’ poi possibile selezionare l’anno di inizio e fine  agendo con il mouse sulla barra orizzontale dei tempi.  
+E' poi possibile selezionare l’anno di inizio e fine  agendo con il mouse sulla barra orizzontale dei tempi.  
 Scorrendo con il mouse le varie linee rappresentate è possibile leggerne i valori a video.  
-Premendo sulla macchina fotografica è possibile scaricare l’immagine in formato png.  
-Analogamente al modulo di “Scarica dati” è possibile scaricare i dati dei modelli, degli RCP e del punto selezionati in formato csv, previa compilazione di alcune informazioni e spunta della presa visione della “data policy” e delle “info e avvertenze”.  
+Premendo sulla macchina fotografica è possibile scaricare l'immagine in formato png.  
+Analogamente al modulo di _**Scarica dati**_ è possibile scaricare i dati dei modelli, degli RCP e del punto selezionati in formato csv, previa compilazione di alcune informazioni e spunta della presa visione della _**Data policy**_ e delle _**Info e avvertenze**_.  
 Tali informazioni rimangono in memoria, se viene selezionato un altro punto o un differente livello informativo.  
 In questo caso, viene scaricato un archivio zip contenente i file csv corrispondenti agli RCP selezionati, con la selezione degli anni richiesta.  
-Come riportato in “Info e avvertenze”, **la risoluzione effettiva delle simulazioni modellistiche è circa 2-3 volte minore rispetto al passo di griglia e quindi non è possibile descrivere fenomeni al di sotto di questa dimensione. Ad esempio, se il modello ha passo di griglia 11 km la risoluzione effettiva è circa 30 km; nel download dell’indicatore sul singolo punto è sempre necessario tener conto di questo aspetto per l’utilizzo del dato.**
+Come riportato in _**Info e avvertenze**_, *la risoluzione effettiva delle simulazioni modellistiche è circa 2-3 volte minore rispetto al passo di griglia e quindi non è possibile descrivere fenomeni al di sotto di questa dimensione. Ad esempio, se il modello ha passo di griglia 11 km la risoluzione effettiva è circa 30 km; nel download dell’indicatore sul singolo punto è sempre necessario tener conto di questo aspetto per l’utilizzo del dato*.
 
-![image](https://user-images.githubusercontent.com/8247321/229275993-55de74cb-b4f7-436e-8648-75e42472ff0d.png)
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/888a7b53-435d-497e-8795-a5585c19bf2f">
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/1fe8055b-fbf3-43fb-b4a6-56dfaf724747">
+
