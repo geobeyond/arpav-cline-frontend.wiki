@@ -33,36 +33,42 @@ Scorrendo con il mouse su info-point è possibile trovare una breve descrizione 
 
 <img width="1919" alt="image" src="https://github.com/user-attachments/assets/d204acf8-f300-4d57-97ae-0f2462a3ca06">
 
-### Quantità e periodo
-Sul terzo tab “Quantità e periodo” è possibile selezionare su quale range temporale è calcolata la “Media” dell’indicatore, “trentennale” (media sul trentennio) o “annuale” (media sull’anno).  
-E’ possibile selezionare due diverse “Quantità”: “anomalia”, intesa come variazione nel futuro rispetto al periodo di riferimento passato (1976-2005) oppure “valore assoluto”, inteso come valore effettivo nel periodo selezionato.  
-Nel caso della media trentennale è possibile selezionare solo l’anomalia, nel caso della media annuale è possibile selezionare sia anomalia che valore assoluto. In caso di anomalia trentennale è necessario sezionare anche il “Periodo” futuro di interesse: “2021-2050” (anomalia del periodo 2021-2050 rispetto al 1976-2005),  oppure “2071-2100” (anomalia del 2071-2100 rispetto al 1976-2005).  
+## Quantità e periodo
+
+Sul terzo tab _**QUANTITÀ E PERIODO**_ è possibile selezionare su quale range temporale è calcolata la *MEDIA* dell'indicatore, *Trentennale* (media sul trentennio) o *Annuale* (media sull’anno).  
+E' possibile selezionare due diverse *QUANTITÀ*: *Anomalia*, intesa come variazione nel futuro rispetto al periodo di riferimento passato (1976-2005) oppure *Valore assoluto*, inteso come valore effettivo nel periodo selezionato.  
+Nel caso della media trentennale è possibile selezionare solo l'anomalia, nel caso della media annuale è possibile selezionare sia anomalia che valore assoluto. In caso di anomalia trentennale è necessario selezionare anche il *PERIODO* futuro di interesse: "2021-2050" (anomalia del periodo 2021-2050 rispetto al 1976-2005),  oppure "2071-2100" (anomalia del 2071-2100 rispetto al 1976-2005).  
 Scorrendo con il mouse su info-point è possibile trovare una breve descrizione dei vari livelli informativi.
 
-![image](https://user-images.githubusercontent.com/8247321/229272863-711986ce-8140-42d9-8cca-4045625f543b.png)
+<img width="1919" alt="image" src="https://github.com/user-attachments/assets/9490b828-35e9-48bc-a12d-5d7760ad6d0e">
 
-### Stagione
-Sul quarto tab “Stagione” è possibile selezionare la stagione su cui viene calcolato l'indicatore: anno (da gennaio a dicembre), inverno (dicembre-gennaio-febbraio), primavera (marzo-aprile-maggio), estate (giugno-luglio-agosto), autunno (settembre-ottobre-novembre). Scorrendo con il mouse su info-point è possibile trovare una breve descrizione dei vari livelli informativi.
+## Stagione
 
-![image](https://user-images.githubusercontent.com/8247321/229273138-f212e716-e536-4f5e-aa7d-52289efd043d.png)
+Sul quarto tab _**STAGIONE**_ è possibile selezionare la stagione su cui viene calcolato l'indicatore: *anno* (da gennaio a dicembre), *inverno* (dicembre-gennaio-febbraio), *primavera* (marzo-aprile-maggio), *estate* (giugno-luglio-agosto), *autunno* (settembre-ottobre-novembre). Scorrendo con il mouse su info-point è possibile trovare una breve descrizione dei vari livelli informativi.
 
-### Scarica Dati e Scarica Mappa
-Su “Scarica dati” è possibile eseguire il download dei dati sottostanti alla mappa in formato NetCDF (Network Common Data Form, è un set di librerie software e formati dati indipendente dalla macchina che supporta la creazione, accesso e condivisione di dati scientifici orientati agli array).  
-Su “Scarica mappa” è possibile eseguire il download di una foto della mappa visualizzata (screenshot) in formato png.
+<img width="1919" alt="image" src="https://github.com/user-attachments/assets/35ae6d8b-1749-40a1-bc37-a35754e760cd">
 
-![image](https://user-images.githubusercontent.com/8247321/229273534-b90df4bb-242d-48f8-b4f9-5e50b49d047d.png)
+## Scarica Dati e Scarica Mappa
 
-#### Modulo per scaricare i dati
-Se si clicca su “Scarica dati” si apre un modulo per il download dei dati.  
+Su _**SCARICA DATI**_ è possibile eseguire il download dei dati sottostanti alla mappa in formato NetCDF (Network Common Data Form, è un set di librerie software e formati dati indipendente dalla macchina che supporta la creazione, accesso e condivisione di dati scientifici orientati agli array). 
+
+Su _**SCARICA MAPPA**_ è possibile eseguire il download di una foto della mappa visualizzata (screenshot) in formato png.
+
+### Modulo per scaricare i dati
+
+Se si clicca su _**SCARICA DATI**_ si apre un modulo per il download dei dati.  
 In alto a sinistra ci sono i dati di riepilogo dei vari livelli informativi richiesti: indicatore, modello e scenario, quantità e periodo, stagione, unità di misura.  
-E’ possibile eseguire un ritaglio dei dati richiesti: per quanto riguarda l’intervallo temporale, agendo con il mouse sull’anno di inizio e fine si può selezionare l’intervallo temporale; inserendo i valori di lat/lon di interesse è possibile selezionare una particolare area geografica di interesse.  
-Successivamente è necessario inserire alcune informazioni obbligatorie: “soggetto” (pubblico/privato), motivo del download (motivi di studio/ricerca, compiti istituzionali, motivi commerciali, altro); ed eventualmente altre informazioni facoltative: comune di interesse dal menù a tendina e istituzione/azienda di appartenenza. Tali informazioni sono raccolte esclusivamente per fini statistici e rimangono in memoria nel caso in cui venga selezionato un altro punto o un differente livello informativo.  
-Prima di procedere al download, è necessario spuntare la “Presa visione” della “Data policy” e delle “Info e avvertenze” descritte nelle apposite sezioni.  
-Infine si può cliccare su “Scarica NetCDF” e procedere con il download. Il file NetCDF scaricato contiene la selezione del tempo e selezione geografica richiesti dall’utente.
+E' possibile eseguire un ritaglio dei dati richiesti: per quanto riguarda l'intervallo temporale, agendo con il mouse sull'anno di inizio e fine si può selezionare l'intervallo temporale; inserendo i valori di lat/lon di interesse è possibile selezionare una particolare area geografica di interesse.  
+Successivamente è necessario inserire alcune informazioni obbligatorie: *soggetto* (pubblico/privato), motivo del download (motivi di studio/ricerca, compiti istituzionali, motivi commerciali, altro); ed eventualmente altre informazioni facoltative: comune di interesse dal menù a tendina e istituzione/azienda di appartenenza. Tali informazioni sono raccolte esclusivamente per fini statistici e rimangono in memoria nel caso in cui venga selezionato un altro punto o un differente livello informativo.  
+Prima di procedere al download, è necessario spuntare la *Presa visione* della **Data policy** e delle **Info e avvertenze** descritte nelle apposite sezioni.  
+Infine si può cliccare su *Cerca NetCDF* e procedere con il download. I file NetCDF scaricati contengono la selezione del tempo e selezione geografica richiesti dall’utente.
 
-![image](https://user-images.githubusercontent.com/8247321/229273985-cd1c80c6-40b8-4296-ac43-a4451d982e51.png)
+<img width="1153" alt="image" src="https://github.com/user-attachments/assets/c9619730-8d04-43e4-9387-1c992790940c">
+<img width="1153" alt="image" src="https://github.com/user-attachments/assets/6d8e2793-2fff-4ebf-b8e5-6e7f8a59a598">
+<img width="1153" alt="image" src="https://github.com/user-attachments/assets/cafb3e97-09f6-4094-9ae2-3eaf23bdf1bb">
 
 ## Navigazione e strumenti della mappa
+
 Nell’immagine seguente si riporta una serie di funzionalità per la navigazione della mappa.  
 In alto a sinistra della mappa è possibile selezionare dal menù a tendina il nome del comune di interesse, centrare la mappa e modificare la trasparenza del livello informativo mostrato.  
 In alto a destra si trova lo zoom della mappa, il selettore della mappa di sfondo (attualmente disponibili OpenStreetMap, immagini satellitari Sentinel), la palette con grandezza e unità di misura dello strato informativo visualizzato.  
