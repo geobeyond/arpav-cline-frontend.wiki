@@ -11,6 +11,11 @@ Il _**Barometro del clima**_ nel grafico al centro della pagina può essere util
 
 <img width="1368" alt="image" src="https://github.com/user-attachments/assets/c4614a4c-651c-4481-ab23-759163bfefbf">
 
+Scorrendo nella pagina verso il basso si possono visualizzare due riquadri, ciascuno con due bottoni, che permette di accedere dalla homepage alle sezioni _**Semplice**_ ed _**Avanzata**_ delle due componenti _**Proiezioni Climatiche**_ e _**Climatologia Storica**_ della piattaforma.
+I bottoni disabilitati stanno a significare che la sezione corrispondente non è ancora stata resa disponibile sulla piattaforma.
+
+<img width="1320" alt="image" src="https://github.com/user-attachments/assets/8010c4f1-02b8-4044-944d-4b6d2e1a32a9">
+
 ### Indicatori
 Gli indicatori climatici descrivono il clima e i suoi cambiamenti nel corso del tempo.  
 Nella piattaforma tali indicatori forniscono informazioni circa le temperature medie, temperature estreme, precipitazioni medie, periodi secchi, precipitazioni estreme e precipitazioni nevose attese per il futuro.  
