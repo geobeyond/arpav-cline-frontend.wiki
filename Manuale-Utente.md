@@ -96,8 +96,8 @@ In alternativa, è possibile digitare nel menù a tendina dei comuni il comune d
 
 Dopo aver selezionato la media annuale su un punto di interesse nelle modalità specificate nel paragrafo precedente, è possibile aprire il modulo di visualizzazione e download delle serie temporali in un punto premendo il simbolo di doppia linea a fianco del menù a tendina dei comuni.  
 In alto a sinistra ci  sono due menù a tendina dove è possibile selezionare due diversi modelli per visualizzarne il confronto.  
-E' possibile visualizzare la serie temporale come media mobile su 11 anni (visualizzata di default) che consente di apprezzare meglio il trend, oppure visualizzarla anno per anno agendo con il mouse sul selettore *Media mobile 11 anni*.  
-Segue la visualizzazione delle serie temporali associate ai modelli selezionati per i 3 diversi RCP, eventualmente selezionabili/deselezionabili agendo con il mouse sulle etichette della legenda.  
+E' possibile visualizzare la serie temporale come media mobile su 11 anni (visualizzata di default) che consente di apprezzare meglio il trend, oppure visualizzarla anno per anno, oppure con lo smoothing LOESS agendo con il mouse sul selettore *Filtro modello*.  
+Segue la visualizzazione delle serie temporali associate ai modelli selezionati per i 3 diversi RCP, eventualmente selezionabili/deselezionabili agendo con il mouse sulle etichette della legenda.  E' presente anche il dato osservato da stazione meteo, se la stazione stessa si trova entro una distanza di 1 km dal punto selezionato. Agendo sul cursore *Filtro stazione* è possibile visualizzare i dati stessi come dato annuale oppure come media mobile 5 anni.
 E' poi possibile selezionare l’anno di inizio e fine  agendo con il mouse sulla barra orizzontale dei tempi o, in alternativa, è possibile digitare l'anno di inizio e fine sulle maschere sotto l'asse delle ascisse del grafico.  
 Scorrendo con il mouse le varie linee rappresentate è possibile leggerne i valori a video.  
 Premendo sulla macchina fotografica è possibile scaricare l'immagine in formato png.  
