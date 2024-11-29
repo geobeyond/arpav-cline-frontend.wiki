@@ -83,7 +83,7 @@ In alternativa, a partire dal menù a tendina dei comuni è possibile digitare i
 
 <img width="1185" alt="image" src="https://github.com/user-attachments/assets/0a8f3e68-8f61-4bd1-b299-a65882f4ba22">
 
-## Selezione di un punto: serie annuali
+## Selezione di un punto: medie annuali
 
 In caso di medie annuali, se si clicca con il mouse su un punto della mappa compaiono i confini comunali; in questo caso, in corrispondenza del punto selezionato si apre un pop-up con il valore del livello informativo mostrato nel punto, l’anno di riferimento e un pulsante  *visualizza la serie temporale per il punto selezionato*; se si preme su quest'ultimo si apre il *Modulo serie temporale* con la visualizzazione della serie temporale per il punto selezionato.  
 In basso a sinistra è presente un selettore tempo dove è possibile la selezione dell’anno da visualizzare.  
