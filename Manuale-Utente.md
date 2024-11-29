@@ -92,18 +92,18 @@ In alternativa, è possibile digitare nel menù a tendina dei comuni il comune d
 
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/f5f8cca0-3131-4f3b-ab34-bbcdd57a6c51">
 
-### Visualizzazione e download di serie temporali in un punto
+### Modulo serie temporali
 
-Dopo aver selezionato la media annuale su un punto di interesse nelle modalità specificate nel paragrafo precedente, è possibile aprire il modulo di visualizzazione e download delle serie temporali in un punto premendo il simbolo di doppia linea a fianco del menù a tendina dei comuni.  
-In alto a sinistra ci  sono due menù a tendina dove è possibile selezionare due diversi modelli per visualizzarne il confronto.  
-E' possibile visualizzare la serie temporale come media mobile su 11 anni (visualizzata di default) che consente di apprezzare meglio il trend, oppure visualizzarla anno per anno, oppure con lo smoothing LOESS agendo con il mouse sul selettore *Filtro modello*.  
-Segue la visualizzazione delle serie temporali associate ai modelli selezionati per i 3 diversi RCP, eventualmente selezionabili/deselezionabili agendo con il mouse sulle etichette della legenda.  E' possibile deselezionare la banda di incertezza con cursore apposito in alto a destra del grafico. E' presente anche il dato osservato da stazione meteo, se la stazione stessa si trova entro una distanza di 1 km dal punto selezionato. Agendo sul cursore *Filtro stazione* è possibile visualizzare i dati stessi come dato annuale oppure come media mobile 5 anni.
-E' poi possibile selezionare l’anno di inizio e fine  agendo con il mouse sulla barra orizzontale dei tempi o, in alternativa, è possibile digitare l'anno di inizio e fine sulle maschere sotto l'asse delle ascisse del grafico.  
+Dopo aver selezionato la media annuale su un punto di interesse nelle modalità specificate nel paragrafo precedente, è possibile aprire il modulo di visualizzazione e download delle serie temporali in un punto premendo il simbolo di doppia linea sul pop-up del punto selezionato.  
+In alto a sinistra ci sono due menù a tendina dove è possibile selezionare due diversi modelli per visualizzarne il confronto.  
+E' possibile visualizzare la serie temporale come media mobile su 11 anni (visualizzata di default) che consente di apprezzare meglio il trend, oppure visualizzarla anno per anno, o in alternativa con la regressione polinomiale  *locally estimated scatterplot smoothing* (LOESS) agendo con il mouse sul selettore *Filtro modello*.  
+Segue la visualizzazione delle serie temporali associate ai modelli selezionati per i 3 diversi RCP, eventualmente selezionabili/deselezionabili agendo con il mouse sulle etichette della legenda.  E' possibile selezionare/deselezionare la banda di incertezza associata alla media di ensemble con cursore apposito in alto a destra del grafico. Nel grafico è presente anche il dato osservato da stazione meteo, se esiste una stazione meteo disponibile entro una distanza di 1 km dal punto selezionato. Agendo sul cursore *Filtro stazione* è possibile visualizzare quest'ultimo dato come dato annuale o, in alternativa, come media mobile su 5 anni.
+E' poi possibile selezionare l’anno di inizio e fine  agendo con il mouse sulla barra orizzontale dei tempi o, in alternativa, è possibile digitare l'anno di inizio e fine sulla maschera dedicata sotto l'asse delle ascisse del grafico.  
 Scorrendo con il mouse le varie linee rappresentate è possibile leggerne i valori a video.  
 Premendo sulla macchina fotografica è possibile scaricare l'immagine in formato png.  
 Analogamente al modulo di _**Scarica dati**_ è possibile scaricare i dati dei modelli, degli RCP e del punto selezionati in formato csv o json previa compilazione di alcune informazioni e spunta della presa visione della _**Data policy**_ e delle _**Info e avvertenze**_.  
 Tali informazioni rimangono in memoria, se viene selezionato un altro punto o un differente livello informativo.  
-In questo caso, viene scaricato un archivio zip contenente i file csv corrispondenti agli RCP selezionati, con la selezione degli anni richiesta.  
+In questo caso, viene scaricato un archivio zip contenente i file csv/json corrispondenti al modello e stazione selezionato, RCP selezionati, con la selezione degli anni richiesta, con o senza incertezza e con lo smoothing selezionato.  Nel caso in cui sia stata selezionata l'incertezza vengono scaricati, oltre al valore medio, anche gli estremi inferiore (*lower_uncertainty*) e superiore (*upper_uncertainty*) della banda di incertezza.
 Come riportato in _**Info e avvertenze**_, *la risoluzione effettiva delle simulazioni modellistiche è circa 2-3 volte minore rispetto al passo di griglia e quindi non è possibile descrivere fenomeni al di sotto di questa dimensione. Ad esempio, se il modello ha passo di griglia 11 km la risoluzione effettiva è circa 30 km; nel download dell’indicatore sul singolo punto è sempre necessario tener conto di questo aspetto per l’utilizzo del dato*.
 
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/888a7b53-435d-497e-8795-a5585c19bf2f">
