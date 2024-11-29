@@ -19,7 +19,7 @@ I bottoni disabilitati stanno a significare che la sezione corrispondente non è
 ## Indicatori
 
 Gli indicatori climatici descrivono il clima e i suoi cambiamenti nel corso del tempo.  
-Nella piattaforma tali indicatori forniscono informazioni circa le temperature medie, temperature estreme, precipitazioni medie, periodi secchi, precipitazioni estreme e precipitazioni nevose attese per il futuro.  
+Nella piattaforma tali indicatori forniscono informazioni circa le temperature, disagio termico, ondate di caldo e freddo, temperature che determinano impatti sulla domanda di energia per riscaldamento e raffrescamento, precipitazioni medie, siccità, precipitazioni estreme e precipitazioni nevose attese per il futuro.  
 Sul primo tab in alto a sinistra _**INDICATORE**_, è possibile spuntare quello di interesse tra un insieme di 13 indicatori climatici; vicino a ciascuno c'è un info-point, in corrispondenza del quale scorrendo con il mouse è possibile vedere la definizione utilizzata per lo specifico indicatore. 
 
 <img width="1919" alt="image" src="https://github.com/user-attachments/assets/da29e379-5c44-427d-923f-241d65019855">
@@ -35,9 +35,9 @@ Scorrendo con il mouse su info-point è possibile trovare una breve descrizione 
 
 ## Quantità e periodo
 
-Sul terzo tab _**QUANTITÀ E PERIODO**_ è possibile selezionare su quale range temporale è calcolata la *MEDIA* dell'indicatore, *Trentennale* (media sul trentennio) o *Annuale* (media sull’anno).  
-E' possibile selezionare due diverse *QUANTITÀ*: *Anomalia*, intesa come variazione nel futuro rispetto al periodo di riferimento passato (1976-2005) oppure *Valore assoluto*, inteso come valore effettivo nel periodo selezionato.  
-Nel caso della media trentennale è possibile selezionare solo l'anomalia, nel caso della media annuale è possibile selezionare sia anomalia che valore assoluto. In caso di anomalia trentennale è necessario selezionare anche il *PERIODO* futuro di interesse: "2021-2050" (anomalia del periodo 2021-2050 rispetto al 1976-2005),  oppure "2071-2100" (anomalia del 2071-2100 rispetto al 1976-2005).  
+Sul terzo tab _**QUANTITÀ E PERIODO**_ è possibile selezionare su quale range temporale è calcolata la *MEDIA* dell'indicatore, *Annuale* (media sull’anno) o *Trentennale* (media sul trentennio).  
+E' possibile selezionare due diverse *QUANTITÀ*: *Valore assoluto*, inteso come valore effettivo nel periodo selezionato oppure *Anomalia*, intesa come variazione nel futuro rispetto al periodo di riferimento passato (1976-2005).  
+Nel caso della media annuale è possibile selezionare sia valore assoluto che anomalia; nel caso della media trentennale è possibile selezionare solo l'anomalia. In quest'ultimo caso, è necessario selezionare anche il *PERIODO* futuro di interesse: "2021-2050" (anomalia del periodo 2021-2050 rispetto al 1976-2005),  oppure "2071-2100" (anomalia del 2071-2100 rispetto al 1976-2005).  
 Scorrendo con il mouse su info-point è possibile trovare una breve descrizione dei vari livelli informativi.
 
 <img width="1919" alt="image" src="https://github.com/user-attachments/assets/9490b828-35e9-48bc-a12d-5d7760ad6d0e">
@@ -57,7 +57,7 @@ Su _**SCARICA MAPPA**_ è possibile eseguire il download di una foto della mappa
 ### Modulo scarica dati
 
 Se si clicca su _**SCARICA DATI**_ si apre un modulo per il download dei dati.  
-In alto a sinistra ci sono i dati di riepilogo dei vari livelli informativi richiesti: indicatore, modello e scenario, quantità e periodo, stagione.  
+In alto a sinistra ci sono dei menù a tendina che permettono di selezionare i vari livelli informativi: indicatore, modello e scenario, quantità e periodo, stagione.  
 E' possibile eseguire un ritaglio dei dati richiesti: per quanto riguarda l'intervallo temporale, agendo con il mouse sull'anno di inizio e fine si può selezionare l'intervallo temporale; inserendo i valori di lat/lon di interesse è possibile selezionare una particolare area geografica di interesse. Alternativamente, è possibile selezionare un'area di interesse agendo con il cursore (*draw a rectagle*) sulla mappa in giallo. 
 Successivamente è necessario inserire alcune informazioni obbligatorie: *soggetto* (pubblico/privato), motivo del download (motivi di studio/ricerca, compiti istituzionali, motivi commerciali, altro); ed eventualmente altre informazioni facoltative: comune di interesse dal menù a tendina e istituzione/azienda di appartenenza. Tali informazioni sono raccolte esclusivamente per fini statistici e rimangono in memoria nel caso in cui venga selezionato un altro punto o un differente livello informativo.  
 Prima di procedere al download, è necessario spuntare la *Presa visione* della **Data policy** e delle **Info e avvertenze** descritte nelle apposite sezioni.  
