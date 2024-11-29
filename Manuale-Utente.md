@@ -2,16 +2,16 @@
 
 ## Homepage
 
-La Piattaforma CliMA Nord-Est [https://clima.arpa.veneto.it/](https://clima.arpa.veneto.it/), nel seguito piattaforma,  si presenta con la homepage della figura seguente.  
+La Piattaforma Clima Nord-Est (CliNE) [https://clima.arpa.veneto.it/](https://clima.arpa.veneto.it/), nel seguito piattaforma,  si presenta con la homepage della figura seguente.  
 Premendo in alto a sinistra sul nome della piattaforma è possibile ritornare alla pagina iniziale.  
 In alto a destra è possibile cliccare con il mouse su _**Info e avvertenze**_, che fornisce tutte le informazioni necessarie per la comprensione e utilizzo consapevole della piattaforma; segue _**Privacy policy**_, che riporta l’informativa del trattamento dei dati personali e _**Data policy**_, che riporta i dettagli della licenza dei dati ambientali.
 **Prima di utilizzare la piattaforma si raccomanda la lettura di tali sezioni.**
 
-Il _**Barometro del clima**_ nel grafico al centro della pagina può essere utilizzato per visualizzare nel dettaglio i valori delle proiezioni climatiche per i tre diversi scenari e confrontarli con le osservazioni da stazione della temperatura registrata. Per una maggiore comprensione, eseguendo il click sulle etichette di scenari ed osservazioni i corrispondenti plot sul grafico si possono disabilitare e abilitare nuovamente con click successivi.
+Il _**Barometro del clima**_ nel grafico al centro della pagina può essere utilizzato per visualizzare nel dettaglio i valori delle proiezioni climatiche per il Nord-Est Italia per i tre diversi scenari e confrontarli con la temperatura media annua registrata dalle stazioni meteo sul territorio veneto. Scorrendo con il mouse sul grafico si leggono a schermo i valori delle proiezioni con la relativa banda di incertezza e dei valori dalle osservazioni. Per una maggiore comprensione, eseguendo il click sulle etichette di scenari ed osservazioni i corrispondenti plot sul grafico si possono disabilitare e abilitare nuovamente con click successivi. Cliccando sul simbolo della macchina fotografica in alto a destra del grafico è possibile scaricare il grafico del *Barometro del clima* come immagine png.
 
 <img width="1368" alt="image" src="https://github.com/user-attachments/assets/c4614a4c-651c-4481-ab23-759163bfefbf">
 
-Scorrendo nella pagina verso il basso si possono visualizzare due riquadri, ciascuno con due bottoni, che permette di accedere dalla homepage alle sezioni _**Semplice**_ ed _**Avanzata**_ delle due componenti _**Proiezioni Climatiche**_ e _**Climatologia Storica**_ della piattaforma.
+Scorrendo nella pagina verso il basso si possono visualizzare due riquadri, ciascuno con due bottoni, che permette di accedere dalla homepage alle sezioni _**Semplice**_ ed _**Avanzata**_ delle due componenti _**Proiezioni Climatiche**_ e _**Climatologia Storica**_ della piattaforma. La prima sezione presenta delle elaborazioni climatiche a partire dai dati rilevati da stazioni meteorologiche sul territorio veneto; la seconda sezione presenta le proiezioni climatiche per il Nord-Est a confronto con i dati da stazione.
 I bottoni disabilitati stanno a significare che la sezione corrispondente non è ancora stata resa disponibile sulla piattaforma.
 
 <img width="1320" alt="image" src="https://github.com/user-attachments/assets/8010c4f1-02b8-4044-944d-4b6d2e1a32a9">
