@@ -57,11 +57,11 @@ Su _**SCARICA MAPPA**_ è possibile eseguire il download di una foto della mappa
 ### Modulo scarica dati
 
 Se si clicca su _**SCARICA DATI**_ si apre un modulo per il download dei dati.  
-In alto a sinistra ci sono dei menù a tendina che permettono di selezionare i vari livelli informativi: indicatore, modello e scenario, quantità e periodo, stagione.  
+In alto a sinistra ci sono dei menù a tendina che permettono di selezionare i vari livelli informativi: indicatore, modello e scenario, quantità e periodo, stagione. Per il modello e scenario, è possibile eseguire una multi-selezione con tasto Ctrl+Invio.
 E' possibile eseguire un ritaglio dei dati richiesti: per quanto riguarda l'intervallo temporale, agendo con il mouse sull'anno di inizio e fine si può selezionare l'intervallo temporale; inserendo i valori di lat/lon di interesse è possibile selezionare una particolare area geografica di interesse. Alternativamente, è possibile selezionare un'area di interesse agendo con il cursore (*draw a rectagle*) sulla mappa in giallo. 
 Successivamente è necessario inserire alcune informazioni obbligatorie: *soggetto* (pubblico/privato), motivo del download (motivi di studio/ricerca, compiti istituzionali, motivi commerciali, altro); ed eventualmente altre informazioni facoltative: comune di interesse dal menù a tendina e istituzione/azienda di appartenenza. Tali informazioni sono raccolte esclusivamente per fini statistici e rimangono in memoria nel caso in cui venga selezionato un altro punto o un differente livello informativo.  
 Prima di procedere al download, è necessario spuntare la *Presa visione* della **Data policy** e delle **Info e avvertenze** descritte nelle apposite sezioni.  
-Infine si può cliccare su *Cerca NetCDF* e procedere con il download per i NetCDF di interesse. I file NetCDF scaricati contengono la selezione del tempo e selezione geografica richiesti dall’utente.
+Infine si può cliccare su *Cerca NetCDF* e procedere con il download per i NetCDF di interesse. Nel caso di media annuale, oltre ai dataser associati alla media di ensemble, ci sono quelli corrispondenti ai limiti inferiori e superiori di incertezza. I file NetCDF scaricati contengono la selezione del tempo e selezione geografica richiesti dall’utente.
 
 <img width="1153" alt="image" src="https://github.com/user-attachments/assets/c9619730-8d04-43e4-9387-1c992790940c">
 <img width="1153" alt="image" src="https://github.com/user-attachments/assets/6d8e2793-2fff-4ebf-b8e5-6e7f8a59a598">
@@ -70,8 +70,8 @@ Infine si può cliccare su *Cerca NetCDF* e procedere con il download per i NetC
 ## Navigazione e strumenti della mappa
 
 Nell’immagine seguente si riporta una serie di funzionalità per la navigazione della mappa.  
-In alto a sinistra della mappa è possibile selezionare dal menù a tendina il nome del comune di interesse, selezionare una posizione lat/lon di interesse, centrare la mappa o riportare alla visualizzazione iniziale e modificare la trasparenza del livello informativo mostrato.  
-In alto a destra si trova lo zoom della mappa, il selettore della mappa di sfondo (attualmente disponibili OpenStreetMap, immagini satellitari Sentinel, mappa con curve di livello OpenTopoMap), la palette con grandezza e unità di misura dello strato informativo visualizzato.  
+In alto a sinistra della mappa è possibile selezionare dal menù a tendina il nome del comune di interesse, selezionare una posizione lat/lon di interesse, centrare la mappa o riportare alla visualizzazione iniziale. 
+In alto a destra si trova lo zoom della mappa, il selettore della mappa di sfondo (attualmente disponibili OpenStreetMap, immagini satellitari Sentinel, mappa con curve di livello OpenTopoMap), il selettore per regolare la trasparenza del livello informativo mostrato, la palette con grandezza e unità di misura dello strato informativo visualizzato.  
 In basso a destra sono visualizzate le coordinate del puntatore; in caso di media annuale, compare in basso a sinistra un selettore del tempo dove è possibile la selezione dell’anno da visualizzare. 
 
 <img width="1185" alt="image" src="https://github.com/user-attachments/assets/2c573278-59c1-4d42-a309-6a04eaf8967b">
