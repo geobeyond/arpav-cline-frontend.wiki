@@ -76,14 +76,14 @@ In caso di media trentennale, è possibile accendere o spegnere le aree di incer
 In basso a destra sono visualizzate le coordinate del puntatore. 
 In caso di media annuale, compare in basso a sinistra un selettore del tempo dove è possibile la selezione dell’anno da visualizzare. 
 
-<img width="1185" alt="image" src="https://github.com/user-attachments/assets/2c573278-59c1-4d42-a309-6a04eaf8967b">
+![incert](https://github.com/user-attachments/assets/14274773-a679-42af-8cdd-3169249ec585)
 
 ## Selezione di un punto: medie trentennali
 
 In caso di medie trentennali, se si clicca con il mouse su un punto qualsiasi della mappa compaiono i confini comunali; in corrispondenza del punto selezionato si apre un pop-up con il valore del livello informativo mostrato nel punto e l’anno di riferimento, che in caso di media trentennale si riferisce all’anno mediano del trentennio (2036 per il trentennio 2021-2050, 2086 per il trentennio 2071-2100).  
 In alternativa, a partire dal menù a tendina dei comuni è possibile digitare il comune di interesse, selezionarlo dalla lista o selezionare una lat/lon specifica di interesse. In tutti questi casi viene visualizzato il punto corrispondente al centroide ISTAT del comune selezionato. 
 
-<img width="1185" alt="image" src="https://github.com/user-attachments/assets/0a8f3e68-8f61-4bd1-b299-a65882f4ba22">
+![30yr](https://github.com/user-attachments/assets/5547beb7-0086-4115-b2de-269011a17d5f)
 
 ## Selezione di un punto: medie annuali
 
@@ -108,6 +108,6 @@ Tali informazioni rimangono in memoria, se viene selezionato un altro punto o un
 In questo caso, viene scaricato un archivio zip contenente i file csv/json corrispondenti al modello e stazione selezionato, RCP selezionati, con la selezione degli anni richiesta, con o senza incertezza e con lo smoothing selezionato.  Nel caso in cui sia stata selezionata l'incertezza vengono scaricati, oltre al valore medio, anche gli estremi inferiore (*lower_uncertainty*) e superiore (*upper_uncertainty*) della banda di incertezza.
 Come riportato in _**Info e avvertenze**_, *la risoluzione effettiva delle simulazioni modellistiche è circa 2-3 volte minore rispetto al passo di griglia e quindi non è possibile descrivere fenomeni al di sotto di questa dimensione. Ad esempio, se il modello ha passo di griglia 11 km la risoluzione effettiva è circa 30 km; nell'utilizzo dell'indicatore sul singolo punto è sempre necessario tener conto di questo aspetto*.
 
-<img width="1920" alt="image" src="https://github.com/user-attachments/assets/888a7b53-435d-497e-8795-a5585c19bf2f">
+![serietemp](https://github.com/user-attachments/assets/bfb812fb-4aa4-4903-a50e-5c1c96277ea6)
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/1fe8055b-fbf3-43fb-b4a6-56dfaf724747">
 
