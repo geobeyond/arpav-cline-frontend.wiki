@@ -9,7 +9,7 @@ In alto a destra è possibile cliccare con il mouse su _**Info e avvertenze**_, 
 
 Il _**Barometro del clima**_ nel grafico al centro della pagina può essere utilizzato per visualizzare nel dettaglio i valori delle proiezioni climatiche per il Nord-Est Italia per i tre diversi scenari e confrontarli con la temperatura media annua registrata dalle stazioni meteo sul territorio veneto. Scorrendo con il mouse sul grafico si leggono a schermo i valori delle proiezioni con la relativa banda di incertezza (media ensemble +/- deviazione standard dei 5 modelli) e dei valori dalle osservazioni. Per una maggiore comprensione, eseguendo il click sulle etichette di scenari ed osservazioni i corrispondenti plot sul grafico si possono disabilitare e abilitare nuovamente con click successivi. Cliccando sul simbolo della macchina fotografica in alto a destra del grafico è possibile scaricare il grafico del *Barometro del clima* come immagine png.
 
-<img width="1368" alt="image" src="https://github.com/user-attachments/assets/c4614a4c-651c-4481-ab23-759163bfefbf">
+![barometro_wc](https://github.com/user-attachments/assets/4b45af56-1e99-420a-a180-0645f4ebefef)
 
 Scorrendo nella pagina verso il basso si possono visualizzare due riquadri, ciascuno con due bottoni, che permette di accedere dalla homepage alle sezioni _**Semplice**_ ed _**Avanzata**_ delle due componenti _**Proiezioni Climatiche**_ e _**Climatologia Storica**_ della piattaforma. La prima sezione presenta delle elaborazioni climatiche a partire dai dati rilevati da stazioni meteorologiche sul territorio veneto; la seconda sezione presenta le proiezioni climatiche per il Nord-Est a confronto con i dati da stazione.
 I bottoni disabilitati stanno a significare che la sezione corrispondente non è ancora stata resa disponibile sulla piattaforma.
@@ -63,7 +63,7 @@ Successivamente è necessario inserire alcune informazioni obbligatorie: *sogget
 Prima di procedere al download, è necessario spuntare la *Presa visione* della **Data policy** e delle **Info e avvertenze** descritte nelle apposite sezioni.  
 Infine cliccando su _**CERCA NETCDF**_ si apre il modulare _**Estrazioni scaricabili**_ e si può procedere con il download cliccando i NetCDF di interesse. Nel caso di media annuale, oltre ai dataset associati alla media di ensemble, ci sono quelli corrispondenti ai limiti inferiori (*lower_bound*) e superiori di incertezza (*upper_bound*). Per le medie trentennali, i file NetCDF contengono due variabili: *indicatore* che rappresenta il valore dell'indicatore e *indicatore_agree* che indica l’accordo dei modelli. Il valore *0* indica buon accordo tra i modelli, mentre il valore *1* indica un cattivo accordo e quindi una proiezione incerta (media di ensemble < deviazione standard dei 5 modelli). I file NetCDF scaricati contengono la selezione del tempo e selezione geografica richiesti dall’utente.
 
-<img width="1153" alt="image" src="https://github.com/user-attachments/assets/c9619730-8d04-43e4-9387-1c992790940c">
+![modulo_scarica](https://github.com/user-attachments/assets/9cd3a80d-1557-4338-b85d-f39f4ae30390)
 <img width="1153" alt="image" src="https://github.com/user-attachments/assets/6d8e2793-2fff-4ebf-b8e5-6e7f8a59a598">
 <img width="1153" alt="image" src="https://github.com/user-attachments/assets/cafb3e97-09f6-4094-9ae2-3eaf23bdf1bb">
 
@@ -78,7 +78,7 @@ In caso di media annuale, compare in basso a sinistra un selettore del tempo dov
 
 ![navigaz1](https://github.com/user-attachments/assets/9813bcbe-15a3-4c01-98b0-cafc2f3dda7a)
 ![navigaz2](https://github.com/user-attachments/assets/46720dce-984d-403c-8f6d-0b2b929a4195)
-
+![indisp](https://github.com/user-attachments/assets/82d5fd1a-456c-4fd8-9bcb-b0ce931c7286)
 
 ## Selezione di un punto: medie trentennali
 
@@ -112,6 +112,6 @@ Tali informazioni rimangono in memoria, se viene selezionato un altro punto o un
 In questo caso, viene scaricato un archivio zip contenente i file csv/json corrispondenti al modello e stazione selezionato, RCP selezionati, con la selezione degli anni richiesta, con o senza incertezza e con lo smoothing selezionato.  Nel caso in cui sia stata selezionata l'incertezza vengono scaricati, oltre al valore medio, anche gli estremi inferiore (*lower_uncertainty*) e superiore (*upper_uncertainty*) della banda di incertezza.
 Come riportato in _**Info e avvertenze**_, *la risoluzione effettiva delle simulazioni modellistiche è circa 2-3 volte minore rispetto al passo di griglia e quindi non è possibile descrivere fenomeni al di sotto di questa dimensione. Ad esempio, se il modello ha passo di griglia 11 km la risoluzione effettiva è circa 30 km; nell'utilizzo dell'indicatore sul singolo punto è sempre necessario tener conto di questo aspetto*.
 
-![serietemp](https://github.com/user-attachments/assets/bfb812fb-4aa4-4903-a50e-5c1c96277ea6)
+![modulo_serie](https://github.com/user-attachments/assets/8cd4e15f-72fc-47a5-a67e-96b29d02dabc)
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/1fe8055b-fbf3-43fb-b4a6-56dfaf724747">
 
