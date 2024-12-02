@@ -47,6 +47,7 @@ Scorrendo con il mouse su info-point è possibile trovare una breve descrizione 
 Sul quarto tab _**STAGIONE**_ è possibile selezionare la stagione su cui viene calcolato l'indicatore: *anno* (da gennaio a dicembre), *inverno* (dicembre-gennaio-febbraio), *primavera* (marzo-aprile-maggio), *estate* (giugno-luglio-agosto), *autunno* (settembre-ottobre-novembre). Scorrendo con il mouse su info-point è possibile trovare una breve descrizione dei vari livelli informativi.
 
 <img width="1919" alt="image" src="https://github.com/user-attachments/assets/35ae6d8b-1749-40a1-bc37-a35754e760cd">
+![indisp](https://github.com/user-attachments/assets/d842ab67-3e2a-4ee8-a136-225da6bac3ab)
 
 ## Scarica Dati e Scarica Mappa
 
@@ -78,7 +79,6 @@ In caso di media annuale, compare in basso a sinistra un selettore del tempo dov
 
 ![navigaz1](https://github.com/user-attachments/assets/9813bcbe-15a3-4c01-98b0-cafc2f3dda7a)
 ![navigaz2](https://github.com/user-attachments/assets/46720dce-984d-403c-8f6d-0b2b929a4195)
-![indisp](https://github.com/user-attachments/assets/82d5fd1a-456c-4fd8-9bcb-b0ce931c7286)
 
 ## Selezione di un punto: medie trentennali
 
