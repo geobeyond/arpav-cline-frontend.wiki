@@ -76,14 +76,17 @@ In caso di media trentennale, è possibile accendere o spegnere le aree di incer
 In basso a destra sono visualizzate le coordinate del puntatore. 
 In caso di media annuale, compare in basso a sinistra un selettore del tempo dove è possibile la selezione dell’anno da visualizzare. 
 
-![incert](https://github.com/user-attachments/assets/14274773-a679-42af-8cdd-3169249ec585)
+![navigaz1](https://github.com/user-attachments/assets/9813bcbe-15a3-4c01-98b0-cafc2f3dda7a)
+![navigaz2](https://github.com/user-attachments/assets/46720dce-984d-403c-8f6d-0b2b929a4195)
+
 
 ## Selezione di un punto: medie trentennali
 
 In caso di medie trentennali, se si clicca con il mouse su un punto qualsiasi della mappa compaiono i confini comunali; in corrispondenza del punto selezionato si apre un pop-up con il valore del livello informativo mostrato nel punto e l’anno di riferimento, che in caso di media trentennale si riferisce all’anno mediano del trentennio (2036 per il trentennio 2021-2050, 2086 per il trentennio 2071-2100).  
 In alternativa, a partire dal menù a tendina dei comuni è possibile digitare il comune di interesse, selezionarlo dalla lista o selezionare una lat/lon specifica di interesse. In tutti questi casi viene visualizzato il punto corrispondente al centroide ISTAT del comune selezionato. 
 
-![30yr](https://github.com/user-attachments/assets/5547beb7-0086-4115-b2de-269011a17d5f)
+![trentennio](https://github.com/user-attachments/assets/26a0630a-630d-4571-8fad-5711eed4d250)
+
 
 ## Selezione di un punto: medie annuali
 
@@ -93,7 +96,7 @@ Come riportato in _**Info e avvertenze**_, **si tratta di proiezioni climatiche 
 In alternativa, è possibile digitare nel menù a tendina dei comuni il comune o la lat/lon di interesse. Anche in questo caso verrà visualizzato il punto corrispondente al centroide ISTAT del comune selezionato. 
 
 
-![serieann](https://github.com/user-attachments/assets/c94e2b27-e05a-4a0f-bd8c-74352e2b0a0f)
+![annual](https://github.com/user-attachments/assets/dd03da03-d606-4d0c-a460-9cb47b1c9b3d)
 
 ### Modulo serie temporale
 
