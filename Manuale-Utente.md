@@ -47,7 +47,8 @@ Scorrendo con il mouse su info-point è possibile trovare una breve descrizione 
 Sul quarto tab _**STAGIONE**_ è possibile selezionare la stagione su cui viene calcolato l'indicatore: *anno* (da gennaio a dicembre), *inverno* (dicembre-gennaio-febbraio), *primavera* (marzo-aprile-maggio), *estate* (giugno-luglio-agosto), *autunno* (settembre-ottobre-novembre). Scorrendo con il mouse su info-point è possibile trovare una breve descrizione dei vari livelli informativi.
 
 <img width="1919" alt="image" src="https://github.com/user-attachments/assets/35ae6d8b-1749-40a1-bc37-a35754e760cd">
-![indisp](https://github.com/user-attachments/assets/d842ab67-3e2a-4ee8-a136-225da6bac3ab)
+
+![popup_indispon](https://github.com/user-attachments/assets/5cb68f7e-8a51-4501-9643-7129c625607d)
 
 ## Scarica Dati e Scarica Mappa
 
