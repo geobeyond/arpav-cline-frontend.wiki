@@ -112,6 +112,6 @@ Tali informazioni rimangono in memoria, se viene selezionato un altro punto o un
 In questo caso, viene scaricato un archivio zip contenente i file csv/json corrispondenti al modello e stazione selezionato, RCP selezionati, con la selezione degli anni richiesta, con o senza incertezza e con lo smoothing selezionato.  Nel caso in cui sia stata selezionata l'incertezza vengono scaricati, oltre al valore medio, anche gli estremi inferiore (*lower_uncertainty*) e superiore (*upper_uncertainty*) della banda di incertezza.
 Come riportato in _**Info e avvertenze**_, *la risoluzione effettiva delle simulazioni modellistiche è circa 2-3 volte minore rispetto al passo di griglia e quindi non è possibile descrivere fenomeni al di sotto di questa dimensione. Ad esempio, se il modello ha passo di griglia 11 km la risoluzione effettiva è circa 30 km; nell'utilizzo dell'indicatore sul singolo punto è sempre necessario tener conto di questo aspetto*.
 
-![modulo_serie](https://github.com/user-attachments/assets/8cd4e15f-72fc-47a5-a67e-96b29d02dabc)
+![serietemp_inc](https://github.com/user-attachments/assets/c8d403c4-2f4f-4a2a-a076-4f309ac70c1e)
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/1fe8055b-fbf3-43fb-b4a6-56dfaf724747">
 
