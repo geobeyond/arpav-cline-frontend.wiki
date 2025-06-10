@@ -123,8 +123,7 @@ Come riportato in _**Info e avvertenze**_, *la risoluzione effettiva delle simul
 Gli indicatori climatici descrivono il clima e i suoi cambiamenti nel corso del tempo.  
 Sul primo tab in alto a sinistra _**INDICATORE**_, è possibile spuntare quello di interesse tra un insieme di molteplici indicatori climatici; vicino a ciascuno c'è un info-point, in corrispondenza del quale scorrendo con il mouse è possibile vedere la definizione utilizzata per lo specifico indicatore. 
 
-<img width="1919" alt="image" src="https://github.com/user-attachments/assets/da29e379-5c44-427d-923f-241d65019855">
-
+![indicatori](https://github.com/user-attachments/assets/07a4f29e-401e-4339-911e-ceaf16c1b48c)
 
 ## Quantità e periodo
 
@@ -132,15 +131,15 @@ Sul secondo tab _**QUANTITÀ E PERIODO**_ è possibile selezionare su quale rang
 E' possibile selezionare due diverse *QUANTITÀ*: *Valore assoluto*, inteso come valore effettivo nel periodo selezionato oppure *Anomalia*, intesa come variazione rispetto al periodo di riferimento (1991-2020). Nel caso di media annuale o decennale è possibile selezionare sia valore assoluto che anomalia; nel caso di media trentennale è possibile selezionare solo valore assoluto.  Nei casi di media decennale o trentennale è necessario selezionare anche il *PERIODO* di interesse: ad esempio 1991-2020.
 Scorrendo con il mouse su info-point è possibile trovare una breve descrizione dei vari livelli informativi.
 
-<img width="1919" alt="image" src="https://github.com/user-attachments/assets/9490b828-35e9-48bc-a12d-5d7760ad6d0e">
+![quantita](https://github.com/user-attachments/assets/4b5507e2-17d4-4d77-9109-a5a40e8d2a6b)
 
 ## Stagione
 
 Sul terzo tab _**STAGIONE**_ è possibile selezionare la stagione su cui viene calcolato l'indicatore: *anno* (da gennaio a dicembre), *inverno* (dicembre-gennaio-febbraio), *primavera* (marzo-aprile-maggio), *estate* (giugno-luglio-agosto), *autunno* (settembre-ottobre-novembre) o i vari mesi dell'anno. Scorrendo con il mouse su info-point è possibile trovare una breve descrizione dei vari livelli informativi.
 
-<img width="1919" alt="image" src="https://github.com/user-attachments/assets/35ae6d8b-1749-40a1-bc37-a35754e760cd">
+![stagione](https://github.com/user-attachments/assets/a8df11bf-b75d-40d3-a660-18baf60fc643)
 
-![popup_indispon](https://github.com/user-attachments/assets/5cb68f7e-8a51-4501-9643-7129c625607d)
+![banner](https://github.com/user-attachments/assets/774929aa-3598-47c0-83c3-034f04d33b72)
 
 ## Scarica dati e Scarica mappa
 
@@ -156,9 +155,8 @@ Successivamente è necessario inserire alcune informazioni obbligatorie: *sogget
 Prima di procedere al download, è necessario spuntare la *Presa visione* della **Data policy** e delle **Info e avvertenze** descritte nelle apposite sezioni.  
 Infine cliccando su _**CERCA NETCDF**_ si apre il modulare _**Estrazioni scaricabili**_ e si può procedere con il download cliccando i NetCDF di interesse. I file NetCDF scaricati contengono la selezione del tempo e selezione geografica richiesti dall’utente.
 
-![modulo_scarica](https://github.com/user-attachments/assets/9cd3a80d-1557-4338-b85d-f39f4ae30390)
-<img width="1153" alt="image" src="https://github.com/user-attachments/assets/6d8e2793-2fff-4ebf-b8e5-6e7f8a59a598">
-<img width="1153" alt="image" src="https://github.com/user-attachments/assets/cafb3e97-09f6-4094-9ae2-3eaf23bdf1bb">
+![scaricadati](https://github.com/user-attachments/assets/b5a01ac0-4b30-43f4-adfe-7e10d2b1b36a)
+![estraz](https://github.com/user-attachments/assets/898d4529-81af-4654-9ce9-2ea33ee78b99)
 
 ## Navigazione e strumenti della mappa
 
@@ -168,16 +166,16 @@ In alto a destra si trova lo zoom della mappa, il selettore della mappa di sfond
 In basso a destra sono visualizzate le coordinate del puntatore. 
 In caso di media annuale, compare in basso a sinistra un selettore del tempo dove è possibile la selezione dell’anno da visualizzare. 
 
-![navigaz1](https://github.com/user-attachments/assets/9813bcbe-15a3-4c01-98b0-cafc2f3dda7a)
-![navigaz2](https://github.com/user-attachments/assets/46720dce-984d-403c-8f6d-0b2b929a4195)
+![navigab1](https://github.com/user-attachments/assets/563bfe73-6c15-44e3-961f-d4e56e9ba818)
+
+![navigab2](https://github.com/user-attachments/assets/272fe8f1-d9e6-4362-9112-73a2c2ef4529)
 
 ## Selezione di un punto: medie trentennali e decennali
 
 In caso di medie trentennali o decennali, se si clicca con il mouse su un punto qualsiasi della mappa compaiono i confini comunali; in corrispondenza del punto selezionato si apre un pop-up con il valore del livello informativo mostrato nel punto e l’anno di riferimento, che in caso di media trentennale o decennale  si riferisce all’ultimo anno del periodo (2020 per il trentennio 1991-2020, 2010 per il decennio 2001-2010).  
 In alternativa, a partire dal menù a tendina dei comuni è possibile digitare il comune di interesse, selezionarlo dalla lista o selezionare una lat/lon specifica di interesse. In tutti questi ultimi casi viene visualizzato il punto corrispondente al centroide ISTAT del comune selezionato. 
 
-![trentennio](https://github.com/user-attachments/assets/26a0630a-630d-4571-8fad-5711eed4d250)
-
+![30yr](https://github.com/user-attachments/assets/7518a5c8-bdca-45d2-95a5-6308ab8f7168)
 
 ## Selezione di un punto: medie annuali
 
@@ -186,8 +184,7 @@ In basso a sinistra è presente un selettore tempo dove è possibile la selezion
 Come riportato in _**Info e avvertenze**_, **I valori nei punti al di fuori delle stazioni meteorologiche sono frutto di interpolazione spaziale.**  
 In alternativa, è possibile digitare nel menù a tendina dei comuni il comune o la lat/lon di interesse. Anche in questo caso verrà visualizzato il punto corrispondente al centroide ISTAT del comune selezionato. 
 
-
-![annual](https://github.com/user-attachments/assets/dd03da03-d606-4d0c-a460-9cb47b1c9b3d)
+![ann](https://github.com/user-attachments/assets/cd0ec257-f21b-4901-8100-036fb2892ab7)
 
 ### Modulo serie temporale
 
@@ -201,6 +198,4 @@ Tali informazioni rimangono in memoria, se viene selezionato un altro punto o un
 In questo caso, viene scaricato un archivio zip contenente i file csv/json corrispondenti al punto selezionato, con la selezione degli anni richiesta e con lo smoothing selezionato. 
 Come riportato in _**Info e avvertenze**_, *I valori nei punti al di fuori delle stazioni meteorologiche sono frutto di interpolazione spaziale*.
 
-![serietemp_inc](https://github.com/user-attachments/assets/c8d403c4-2f4f-4a2a-a076-4f309ac70c1e)
-<img width="1920" alt="image" src="https://github.com/user-attachments/assets/1fe8055b-fbf3-43fb-b4a6-56dfaf724747">
-
+![serietemporale](https://github.com/user-attachments/assets/992d7acb-82ed-4d6c-8d01-d93744fcdcfe)
