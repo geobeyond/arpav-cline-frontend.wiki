@@ -16,7 +16,8 @@ Scorrendo nella pagina verso il basso si possono visualizzare due riquadri, cias
 
 # Proiezioni climatiche
 
-## Indicatori
+## Menù
+### Indicatori
 
 Gli indicatori climatici descrivono il clima e i suoi cambiamenti nel corso del tempo.  
 Nella piattaforma tali indicatori forniscono informazioni circa le temperature, disagio termico, ondate di caldo e freddo, temperature che determinano impatti sulla domanda di energia per riscaldamento e raffrescamento, precipitazioni medie, siccità, precipitazioni estreme e precipitazioni nevose attese per il futuro.  
@@ -24,7 +25,7 @@ Sul primo tab in alto a sinistra _**INDICATORE**_, è possibile spuntare quello 
 
 <img width="1919" alt="image" src="https://github.com/user-attachments/assets/da29e379-5c44-427d-923f-241d65019855">
 
-## Modello e scenario
+### Modello e scenario
 
 Sul secondo tab _**MODELLO E SCENARIO**_ è possibile selezionare tra un insieme di 5 modelli regionali climatici e una _**Media ensemble**_, quest’ultimo visualizzato di default.  
 Come riportato in _**Info e avvertenze**_, *sono presenti 5 diverse simulazioni modellistiche e una media di ensemble come migliore proiezione per il futuro. Tutte le simulazioni modellistiche sono caratterizzate da un certo grado di incertezza, che è dovuta essenzialmente allo scenario di emissione, alla rappresentazione dei processi fisici (fisica delle nubi, bilancio energetico alla superficie, …) e alla variabilità naturale del sistema climatico. L'incertezza dei modelli considerati è fornita dalla deviazione standard dell’insieme di modelli considerati. Nell'utilizzo delle proiezioni, la media di ensemble può essere considerata come la proiezione futura più probabile, ma l'incertezza fornita dai diversi output delle varie simulazioni modellistiche va sempre tenuta in considerazione. Attualmente in CliNE si tiene conto dell'incertezza nei modi seguenti: per le mappe di anomalia trentennale, le aree dove i modelli non hanno un buon accordo (Stocker at el., 2013) e quindi la proiezione è incerta sono ombreggiate (media di ensemble < deviazione standard dei 5 modelli); per le serie annuali puntuali, oltre alla media di ensemble vengono forniti gli estremi di incertezza superiore e inferiore (media ensemble +/- deviazione standard dei 5 modelli).*
@@ -33,7 +34,7 @@ Scorrendo con il mouse su info-point è possibile trovare una breve descrizione 
 
 <img width="1919" alt="image" src="https://github.com/user-attachments/assets/d204acf8-f300-4d57-97ae-0f2462a3ca06">
 
-## Quantità e periodo
+### Quantità e periodo
 
 Sul terzo tab _**QUANTITÀ E PERIODO**_ è possibile selezionare su quale range temporale è calcolata la *MEDIA* dell'indicatore, *Annuale* (media sull’anno) o *Trentennale* (media sul trentennio).  
 E' possibile selezionare due diverse *QUANTITÀ*: *Valore assoluto*, inteso come valore effettivo nel periodo selezionato oppure *Anomalia*, intesa come variazione nel futuro rispetto al periodo di riferimento passato (1976-2005).  
@@ -42,7 +43,7 @@ Scorrendo con il mouse su info-point è possibile trovare una breve descrizione 
 
 <img width="1919" alt="image" src="https://github.com/user-attachments/assets/9490b828-35e9-48bc-a12d-5d7760ad6d0e">
 
-## Stagione
+### Stagione
 
 Sul quarto tab _**STAGIONE**_ è possibile selezionare la stagione su cui viene calcolato l'indicatore: *anno* (da gennaio a dicembre), *inverno* (dicembre-gennaio-febbraio), *primavera* (marzo-aprile-maggio), *estate* (giugno-luglio-agosto), *autunno* (settembre-ottobre-novembre). Scorrendo con il mouse su info-point è possibile trovare una breve descrizione dei vari livelli informativi.
 
@@ -118,14 +119,16 @@ Come riportato in _**Info e avvertenze**_, *la risoluzione effettiva delle simul
 
 # Climatologia storica
 
-## Indicatori
+## Menù
+
+### Indicatori
 
 Gli indicatori climatici descrivono il clima e i suoi cambiamenti nel corso del tempo.  
 Sul primo tab in alto a sinistra _**INDICATORE**_, è possibile spuntare quello di interesse tra un insieme di molteplici indicatori climatici; vicino a ciascuno c'è un info-point, in corrispondenza del quale scorrendo con il mouse è possibile vedere la definizione utilizzata per lo specifico indicatore. 
 
 ![indicatori](https://github.com/user-attachments/assets/07a4f29e-401e-4339-911e-ceaf16c1b48c)
 
-## Quantità e periodo
+### Quantità e periodo
 
 Sul secondo tab _**QUANTITÀ E PERIODO**_ è possibile selezionare su quale range temporale è calcolata la *MEDIA* dell'indicatore, *Annuale* (media sull’anno), *Decennale* (media sul decennio) o *Trentennale* (media sul trentennio).
 E' possibile selezionare due diverse *QUANTITÀ*: *Valore assoluto*, inteso come valore effettivo nel periodo selezionato oppure *Anomalia*, intesa come variazione rispetto al periodo di riferimento (1991-2020). Nel caso di media annuale o decennale è possibile selezionare sia valore assoluto che anomalia; nel caso di media trentennale è possibile selezionare solo valore assoluto.  Nei casi di media decennale o trentennale è necessario selezionare anche il *PERIODO* di interesse: ad esempio 1991-2020.
@@ -133,7 +136,7 @@ Scorrendo con il mouse su info-point è possibile trovare una breve descrizione 
 
 ![quantita](https://github.com/user-attachments/assets/4b5507e2-17d4-4d77-9109-a5a40e8d2a6b)
 
-## Stagione
+### Stagione
 
 Sul terzo tab _**STAGIONE**_ è possibile selezionare la stagione su cui viene calcolato l'indicatore: *anno* (da gennaio a dicembre), *inverno* (dicembre-gennaio-febbraio), *primavera* (marzo-aprile-maggio), *estate* (giugno-luglio-agosto), *autunno* (settembre-ottobre-novembre) o i vari mesi dell'anno. Scorrendo con il mouse su info-point è possibile trovare una breve descrizione dei vari livelli informativi.
 
