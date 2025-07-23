@@ -16,7 +16,7 @@
 ---
 
 
-### **4. Traduzione tramite strumenti integrati**
+### **3. Traduzione tramite strumenti integrati**
 
 * Fare clic su un campo di traduzione per modificarlo
 * Tolgee può fornire suggerimenti da:
@@ -28,7 +28,7 @@
 
 ---
 
-### **5. Funzionalità aggiuntive**
+### **4. Funzionalità aggiuntive**
 
 * **"Auto-translate all"**: compila automaticamente tutti i campi non tradotti con traduzione automatica
 * **Vista contesto**: se disponibili, vengono mostrati screenshot o esempi d’uso per aiutare la comprensione
@@ -36,19 +36,9 @@
 
 ---
 
-### **6. Salvataggio e revisione**
+### **5. Salvataggio e revisione**
 
 * Fare clic su **"Salva"** dopo aver inserito una traduzione
 * Se si dispone delle autorizzazioni, è possibile contrassegnare la traduzione come **"Revisionata"**
 * È possibile aggiungere commenti per chiarimenti o discussioni con altri traduttori
 
----
-
-### **7. Traduzione in linea (se attivata)**
-
-* Se il progetto utilizza l’integrazione in-app di Tolgee, è possibile tradurre direttamente nell’interfaccia dell’applicazione in esecuzione
-* Un overlay fluttuante consente di fare clic sul testo e tradurlo nel contesto reale
-
----
-
-Fammi sapere se desideri una versione con screenshot simulati o l’esportazione in PDF per una guida formale.
