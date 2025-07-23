@@ -1,10 +1,10 @@
-**Guida rapida all'uso di Tolgee come traduttore**
+
 
 ### **1. Accesso alla piattaforma**
 
-* Visitare il sito: [https://app.tolgee.io/](https://app.tolgee.io)
+* Visitare il sito: [https://tolgee.arpa.veneto.it/](https://tolgee.arpa.veneto.it)
 * Accedere con le proprie credenziali
-* Selezionare il progetto di riferimento dalla dashboard
+* Selezionare il progetto di riferimento dalla dashboard (dovrebbe esserci solo quello di CLINE
 
 ---
 
@@ -15,16 +15,6 @@
 
 ---
 
-### **3. Visualizzazione e modifica delle chiavi di traduzione**
-
-* L’interfaccia mostra le chiavi di traduzione in formato tabellare
-* Le colonne principali sono:
-
-  * **Key**: identificatore utilizzato nel codice
-  * **Lingua di base**: solitamente inglese o altra lingua sorgente
-  * **Traduzione**: campo modificabile per inserire la traduzione
-
----
 
 ### **4. Traduzione tramite strumenti integrati**
 
