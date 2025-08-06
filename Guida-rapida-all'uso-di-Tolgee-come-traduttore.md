@@ -2,7 +2,7 @@
 
 ### **1. Accesso alla piattaforma**
 
-* Visitare il sito: [https://tolgee.arpa.veneto.it/](https://tolgee.arpa.veneto.it)
+* Visitare il sito: [https://clima-tolgee.arpa.veneto.it/](https://clima-tolgee.arpa.veneto.it)
 * Accedere con le proprie credenziali
 * Selezionare il progetto di riferimento dalla dashboard (dovrebbe esserci solo quello di CLINE
 
